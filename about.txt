@@ -1,0 +1,4 @@
+Name: Azim Myrzagulov
+Course: Sca-23c
+Favorite programming language: Python
+
